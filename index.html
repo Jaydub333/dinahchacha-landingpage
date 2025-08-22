@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dinah Chacha - Goddess of Servants</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Dinah Chacha</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#donate">Donate</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-main">Dinah Chacha</span>
+                    <span class="title-subtitle">Goddess of Servants</span>
+                </h1>
+                <p class="hero-description">
+                    Guardian of those who serve with devotion, protector of the humble, 
+                    and divine blessing upon all who dedicate their lives to caring for others.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#donate" class="btn btn-primary">
+                        <i class="fas fa-heart"></i>
+                        Make a Donation
+                    </a>
+                    <a href="#about" class="btn btn-secondary">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="goddess-icon">
+                    <img src="https://png.pngtree.com/png-vector/20230928/ourmid/pngtree-gold-crown-king-png-image_10149177.png" alt="Royal Crown" style="width: 150px;">
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Dinah Chacha</h2>
+                <p class="section-subtitle">The Divine Protector of All Who Serve</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-hands-helping"></i>
+                        </div>
+                        <h3>Guardian of Service</h3>
+                        <p>Dinah Chacha watches over all who dedicate their lives to serving others - from household helpers to caregivers, from hospitality workers to those who tend to the needs of families and communities.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Divine Protection</h3>
+                        <p>She offers protection, strength, and dignity to those whose work is often unseen but essential. Her blessing brings recognition and respect to the noble act of service.</p>
+                    </div>
+                    <div class="about-card">
+                        <div class="card-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <h3>Blessing of Prosperity</h3>
+                        <p>Through devotion to Dinah Chacha, servants find not only spiritual fulfillment but also material prosperity and the respect they deserve for their invaluable contributions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Donation Section -->
+    <section id="donate" class="donate">
+        <div class="container">
+            <div class="section-header">
+                <h2>Support Our Mission</h2>
+                <p class="section-subtitle">Help us spread the blessings of Dinah Chacha</p>
+            </div>
+            <div class="donate-content">
+                <div class="donate-text">
+                    <h3>Your Donation Makes a Difference</h3>
+                    <p>Your generous contribution helps us:</p>
+                    <ul class="donate-list">
+                        <li><i class="fas fa-check"></i> Support servants and caregivers in need</li>
+                        <li><i class="fas fa-check"></i> Spread awareness of Dinah Chacha's blessings</li>
+                        <li><i class="fas fa-check"></i> Provide resources for spiritual guidance</li>
+                        <li><i class="fas fa-check"></i> Build a community of devoted followers</li>
+                    </ul>
+                </div>
+                <div class="donate-form">
+                    <div class="donation-amounts">
+                        <h4>Choose an Amount</h4>
+                        <div class="amount-buttons">
+                            <button class="amount-btn" data-amount="25">$25</button>
+                            <button class="amount-btn" data-amount="50">$50</button>
+                            <button class="amount-btn" data-amount="100">$100</button>
+                            <button class="amount-btn" data-amount="250">$250</button>
+                        </div>
+                        <div class="custom-amount">
+                            <input type="number" id="customAmount" placeholder="Custom amount" min="1">
+                        </div>
+                    </div>
+                    
+                    <!-- PayPal Donate Button -->
+                    <div class="paypal-container">
+                        <form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+                            <input type="hidden" name="cmd" value="_donations" />
+                            <input type="hidden" name="business" value="dinahchali90@gmail.com" />
+                            <input type="hidden" name="currency_code" value="USD" />
+                            <input type="hidden" name="amount" id="donationAmount" value="25" />
+                            <input type="hidden" name="item_name" value="Donation to Dinah Chacha - Goddess of Servants" />
+                            <input type="hidden" name="return" value="http://localhost:8000/thank-you.html" />
+                            <input type="hidden" name="cancel_return" value="http://localhost:8000" />
+                            <button type="submit" class="paypal-btn">
+                                <i class="fab fa-paypal"></i>
+                                Donate with PayPal
+                            </button>
+                        </form>
+                        <p class="secure-note">
+                            <i class="fas fa-lock"></i>
+                            Secure donation powered by PayPal
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Connect With Us</h2>
+                <p class="section-subtitle">Join our community of devoted followers</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>blessings@dinahchacha.org</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Sacred Temple of Service<br>123 Divine Way, Spiritual City</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Dinah Chacha</h3>
+                    <p>Goddess of Servants - Blessing all who serve with devotion and humility.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#donate">Donate</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Prayer Requests</a></li>
+                        <li><a href="#">Spiritual Guidance</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Resources</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dinah Chacha - Goddess of Servants. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
